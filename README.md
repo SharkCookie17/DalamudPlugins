@@ -1,3 +1,22 @@
+# Shark Cookie’s Dalamud plugins
+
+Add this URL once under **/xlsettings → Experimental → Custom Plugin Repositories**. Click **+**, save, then open **/xlplugins** to install either or both plugins.
+
+```text
+https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
+```
+
+Already using this URL? Refresh the plugin list. Remove any matching development plugin entry and restart FFXIV before switching to the repository version.
+
+| Plugin | Version | Command | Download |
+| --- | --- | --- | --- |
+| [Glamour Lens](#glamour-lens) | 1.0.1 | `/glamourlens` | [Plugin ZIP](./GlamourLens-1.0.1.zip?raw=true) |
+| [Daily Routines English Toolkit](./DailyRoutines-English/) | 3.5 | `/drenglish` | [Plugin ZIP](./DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip?raw=true) |
+
+**Daily Routines English Toolkit** requires Daily Routines installed separately. Online translation is opt-in. Changelog translation is experimental. The [Aetherial desktop installer and source](./DailyRoutines-English/DailyRoutines-English-Toolkit-v3.5-Aetherial.zip?raw=true) are also available.
+
+---
+
 ![Glamour Lens — See beyond the glamour](banner.png)
 
 # Glamour Lens

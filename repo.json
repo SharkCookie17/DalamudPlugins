@@ -22,5 +22,30 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "Changelog": "Improved login collection checks, manual reapplication and preview diagnostics."
+  },
+  {
+    "Author": "Shark Cookie",
+    "Name": "Daily Routines English Toolkit",
+    "InternalName": "DrEnglishBridge",
+    "AssemblyVersion": "3.5.0.0",
+    "Description": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.",
+    "Punchline": "English translations and catalog tools, in game",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "RepoUrl": "https://github.com/SharkCookie17/Glamour-Lens/tree/main/DailyRoutines-English",
+    "Tags": [
+      "translation",
+      "localization",
+      "English"
+    ],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "Changelog": "Aetherial v3.5 with optional local LibreTranslate fallback and experimental changelog translations."
   }
 ]
