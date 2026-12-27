@@ -13,7 +13,7 @@ Compare vanilla and modded appearances in **FINAL FANTASY XIV**. Click the wizar
 Copy this **Dalamud repository URL** using the copy button on the code block.
 
 ```text
-https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json
+https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
 ```
 
 > **Already installed?** If your repository entry still uses the previous GitHub username, replace it with the URL above. If you installed the development DLL manually, remove its entry from **Dev Plugin Locations** and restart FFXIV before installing through the repository. Keep only one copy enabled.
