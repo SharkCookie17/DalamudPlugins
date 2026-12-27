@@ -1,36 +1,74 @@
-![Glamour Lens banner](banner.png)
+![Glamour Lens — See beyond the glamour](banner.png)
 
 # Glamour Lens
 
-*See beyond the glamour.*
+**Version 1.0.1** · Windows x64 · Dalamud API 15 · By [Shark Cookie](https://github.com/SharkCookie17)
 
-**Version 1.0.1 · By Shark Cookie · Dalamud API 15**
+Compare vanilla and modded appearances in **FINAL FANTASY XIV**. Click the wizard hat in **Examine** to switch looks for yourself or a nearby synced player. At **Character Selection**, choose a Penumbra collection for each character and preview your favorite outfit before logging in.
 
-Glamour Lens lets you compare vanilla and modded looks in FINAL FANTASY XIV. Click the wizard hat in Examine to switch views for yourself or a nearby synced player. At character selection, choose a Penumbra collection for each character and preview a saved in-game outfit before you log in.
+[Installation](#installation) · [Examine](#examine) · [Character selection](#character-selection) · [Commands](#commands) · [Troubleshooting](#troubleshooting)
 
-## Install through Dalamud
+## Installation
 
-Use XIVLauncher with Dalamud enabled. If you used the developer build, remove its DLL entry from Dev Plugin Locations and restart the game before installing this copy.
+Copy this **Dalamud repository URL** using the copy button on the code block.
 
-1. Type `/xlsettings` in FFXIV.
-2. Open **Experimental** and find **Custom Plugin Repositories**.
-3. Paste the following URL into the empty field.
+```text
+https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json
+```
 
-   ```text
-   https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json
-   ```
+> **Already installed?** If your repository entry still uses the previous GitHub username, replace it with the URL above. If you installed the development DLL manually, remove its entry from **Dev Plugin Locations** and restart FFXIV before installing through the repository. Keep only one copy enabled.
 
-4. Click **+**, then **Save and Close**.
-5. Open `/xlplugins`, search for **Glamour Lens**, and click **Install**.
-6. Type `/glamourlens` to open settings.
+1. Launch FFXIV through **XIVLauncher** with Dalamud enabled.
+2. Type `/xlsettings` and open **Experimental → Custom Plugin Repositories**.
+3. Paste the URL into the empty field, click **+**, then **Save and Close**.
+4. Type `/xlplugins`, search for **Glamour Lens**, and click **Install**.
+5. Open `/glamourlens` or click the plugin’s settings cog.
 
-## First use
+### Set up your appearance plugins
 
-Keep **Penumbra** and **Glamourer** enabled for your own look. **PlayerSync** is needed for synced previews of other players. In Penumbra Behavior, enable **Use Assigned Collections in Inspect Windows** and disable **Use No Mods in Inspect Windows**.
+| Plugin | What it does |
+| --- | --- |
+| **Penumbra** | Loads mod files from your collections. |
+| **Glamourer** | Provides the in-game appearance you can save for character selection. |
+| **PlayerSync** | Enables synced previews of other players. You can examine yourself without it. |
 
-- **Examine** a nearby synced player or run `/glamourlens self`. Use the wizard hat below the reset arrow to switch views. Players without a detected sync keep the normal Examine preview.
-- **Save your look** under Character Selection in settings. Turn off auto-save if you want to keep a particular outfit. Saved looks include customization, hair, armor, accessories and dyes. They exclude weapons, glasses, body scaling, poses and mod files.
-- **Choose a login collection** at character selection. Select your character, pick a collection and click **Apply collection** if needed. **Show Vanilla** keeps your choice. **Automatic** clears the manual override. There is no need to create a permanent assignment.
+In **Penumbra → Behavior**, turn **Use Assigned Collections in Inspect Windows** on and **Use No Mods in Inspect Windows** off.
+
+## Examine
+
+Examine a nearby player or type `/glamourlens self` to open your own preview. On your first inspection, a guide highlights the **wizard hat** beside the list button, below the reset arrow.
+
+- Click the hat to **Show Vanilla**. The character keeps their in-game glamour and dyes.
+- Click again to **Show Synced** for another player or **Show Local Mods** for yourself.
+- If Glamour Lens cannot detect a sync, it leaves the normal Examine preview in place.
+
+You can hide the hat, replay the guide, or switch the open preview from **Settings → Examine**.
+
+## Character selection
+
+### Pick a collection
+
+Select a character and open **Login collection**. Choose a named Penumbra collection to request its modded preview. Glamour Lens remembers the choice for that character.
+
+| Control | What happens |
+| --- | --- |
+| **Apply collection** | Reapplies your selection and refreshes the model. |
+| **Show Vanilla** | Temporarily hides mods while keeping your selection. |
+| **Show Modded** | Returns to the modded preview. |
+| **Automatic** | Clears the manual selection and follows Penumbra’s usual assignments. |
+
+The login picker uses a temporary assignment. The separate **Advanced → Assign active collection to my character** action changes Penumbra permanently and also affects normal gameplay. You can skip that step when using the picker.
+
+### Save your in-game look
+
+A collection determines which mod files load. A saved look determines which hairstyle and equipment the preview wears. If you use Glamourer to change your outfit, save that look too.
+
+1. Log in and put on the appearance you want.
+2. Open `/glamourlens` and select **Character Selection**.
+3. To keep one favorite outfit, turn off **Auto-save my in-game look**. Leave it on to follow future changes.
+4. Click **Save current look for login** and wait for confirmation before logging out.
+
+Saved looks include character customization, hair, armor, accessories, and dyes. Weapons, glasses, body scaling, poses, and mod files are excluded. Character IDs, collection choices, and appearance data are stored locally in Dalamud settings.
 
 ## Commands
 
@@ -40,12 +78,31 @@ Keep **Penumbra** and **Glamourer** enabled for your own look. **PlayerSync** is
 | `/glamourlens self` | Examine yourself |
 | `/glamourlens toggle` | Switch the open Examine preview |
 | `/glamourlens tutorial` | Replay the wizard hat guide |
+| `/glamourlens retry` | Recheck the current Examine preview |
 | `/glamourlens status` | Print diagnostic information |
+| `/glamourlens debug` | Toggle chat diagnostics |
+| `/glamourlens on` or `/glamourlens off` | Enable or disable Examine previews independently of character selection |
 
-Existing `/syncexamine` commands still work. The plugin keeps the internal name `SyncExamine` for compatibility.
+The original `/syncexamine` commands still work. The internal name remains `SyncExamine` to preserve existing settings.
 
 ## Troubleshooting
 
-If the login preview stays vanilla, open **Details** and check the actual collection and file count. Check that the selected collection has enabled replacements for the equipment or hair you are wearing. The login hotfix has passed offline checks and still needs in-game verification.
+**My collection is selected, but the character still looks vanilla.**  
+Click **Apply collection**, wait for the refresh, and check **Details**. Compare the **Login** collection with your selection. The file count covers the whole collection. Even a large collection may have no replacements for the hairstyle or gear currently displayed. If the outfit itself is wrong, save your in-game look again.
 
-Glamour Lens stores character IDs, collection choices and saved appearances locally in Dalamud settings. The login picker uses temporary Penumbra assignments. The separate Advanced assignment option makes a persistent change in Penumbra. Native preview functions can break after updates. Third-party tools carry account risk. This independent plugin is unaffiliated with Square Enix.
+**The login panel is missing.**  
+Open **Settings → Character Selection**, enable **Manage character selection** and **Show the login panel**, then click **Reset panel position**.
+
+**The wizard hat is missing.**  
+Enable **Examine previews** and **Show the wizard hat button** under **Settings → Examine**. You can also use `/glamourlens toggle` while Examine is open.
+
+**Still stuck?**  
+[Report an issue](https://github.com/SharkCookie17/Glamour-Lens/issues) with your plugin version, what you clicked, and the status message from **Details** or `/glamourlens status`. Hide private names and identifiers in screenshots.
+
+## Version 1.0.1
+
+This update adds **Apply collection**, checks whether Penumbra still has the selected assignment, and retries a missed or mismatched login preview once. The hotfix passed offline checks. In-game verification is still pending.
+
+---
+
+Glamour Lens is an independent community plugin by Shark Cookie, unaffiliated with Square Enix. Third-party tools carry account risk. Game or Penumbra updates can break native preview functions or cause crashes.
