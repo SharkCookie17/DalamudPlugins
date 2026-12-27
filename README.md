@@ -10,10 +10,10 @@ Already using this URL? Refresh the plugin list. Remove any matching development
 
 | Plugin | Version | Command | Download |
 | --- | --- | --- | --- |
-| [Glamour Lens](#glamour-lens) | 1.0.1 | `/glamourlens` | [Plugin ZIP](./GlamourLens-1.0.1.zip?raw=true) |
-| [Daily Routines English Toolkit](./DailyRoutines-English/) | 3.5 | `/drenglish` | [Plugin ZIP](./DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip?raw=true) |
+| [Glamour Lens](#glamour-lens) | 1.0.1.1 | `/glamourlens` | [Plugin ZIP](./GlamourLens-1.0.1.1.zip?raw=true) |
+| [Daily Routines English Toolkit](./DailyRoutines-English/) | 3.5.0.1 | `/drenglish` | [Plugin ZIP](./DailyRoutines-English/DrEnglishBridge-3.5.0.1.zip?raw=true) |
 
-**Daily Routines English Toolkit** requires Daily Routines installed separately. Online translation is opt-in. Changelog translation is experimental. The [Aetherial desktop installer and source](./DailyRoutines-English/DailyRoutines-English-Toolkit-v3.5-Aetherial.zip?raw=true) are also available.
+**Daily Routines English Toolkit** requires Daily Routines installed separately. Online translation is opt-in. Changelog translation is experimental. The [Aetherial desktop installer and source](./DailyRoutines-English/DailyRoutines-English-Toolkit-v3.5-Aetherial-Icons.zip?raw=true) are also available.
 
 ---
 

@@ -3,7 +3,7 @@
     "Author": "Shark Cookie",
     "Name": "Glamour Lens",
     "InternalName": "SyncExamine",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.1.1",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Preview synced looks in Examine and choose a collection at character selection.",
@@ -15,19 +15,19 @@
       "penumbra"
     ],
     "RepoUrl": "https://github.com/SharkCookie17/Glamour-Lens",
-    "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.zip",
+    "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/SyncExamine-1.0.1.1.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/GlamourLens-1.0.1.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Improved login collection checks, manual reapplication and preview diagnostics."
+    "Changelog": "Updated Dalamud icon URL and bundled the icon for local installs. Plugin code unchanged."
   },
   {
     "Author": "Shark Cookie",
     "Name": "Daily Routines English Toolkit",
     "InternalName": "DrEnglishBridge",
-    "AssemblyVersion": "3.5.0.0",
+    "AssemblyVersion": "3.5.0.1",
     "Description": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.",
     "Punchline": "English translations and catalog tools, in game",
     "ApplicableVersion": "any",
@@ -41,11 +41,12 @@
       "localization",
       "English"
     ],
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/DailyRoutines-English/DrEnglishBridge-3.5.0.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Changelog": "Aetherial v3.5 with optional local LibreTranslate fallback and experimental changelog translations."
+    "Changelog": "Updated Dalamud icon URL and bundled the icon for local installs. Plugin code unchanged.",
+    "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/DrEnglishBridge-3.5.0.1.png"
   }
 ]

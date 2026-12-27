@@ -2,7 +2,7 @@
   "Author": "Shark Cookie",
   "Name": "Glamour Lens",
   "InternalName": "SyncExamine",
-  "AssemblyVersion": "1.0.1.0",
+  "AssemblyVersion": "1.0.1.1",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 15,
   "Punchline": "Preview synced looks in Examine and choose a collection at character selection.",
@@ -13,5 +13,5 @@
     "appearance",
     "penumbra"
   ],
-  "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/icon.png"
+  "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/SyncExamine-1.0.1.1.png"
 }

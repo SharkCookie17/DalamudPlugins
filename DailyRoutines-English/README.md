@@ -2,13 +2,13 @@
 
 Install **Daily Routines** separately. Add the [shared plugin feed](https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json) to Dalamud, then search for **Daily Routines English Toolkit** in `/xlplugins`. Open `/drenglish` to check status. Use only one installation method.
 
-[Compiled plugin ZIP](./DrEnglishBridge-3.5.0.0.zip?raw=true) · [All plugins](../)
+[Compiled plugin ZIP](./DrEnglishBridge-3.5.0.1.zip?raw=true) · [All plugins](../)
 
 The plugin was compiled against Dalamud 15.0.5.0. Catalog tests passed for 3,030 entries and 335 supplemental corrections. In-game behavior is unverified.
 
 ## Alternative Windows installer and source
 
-[Download the Windows toolkit](./DailyRoutines-English-Toolkit-v3.5-Aetherial.zip?raw=true)
+[Download the Windows toolkit](./DailyRoutines-English-Toolkit-v3.5-Aetherial-Icons.zip?raw=true)
 
 The desktop toolkit adds English translations to Daily Routines and includes a themed desktop installer. The ZIP contains source and build scripts. The installer builds the plugin locally using your installed Dalamud files.
 
