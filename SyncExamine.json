@@ -7,5 +7,11 @@
   "DalamudApiLevel": 15,
   "Punchline": "Preview synced looks in Examine and choose a collection at character selection.",
   "Description": "Switch between vanilla and modded appearances with the wizard hat in Examine. Pick a Penumbra collection for each login preview and save your in-game look. Open /glamourlens for settings. Synced previews require PlayerSync.",
-  "Tags": ["glamour", "examine", "appearance", "penumbra"]
+  "Tags": [
+    "glamour",
+    "examine",
+    "appearance",
+    "penumbra"
+  ],
+  "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/images/icon.png"
 }
