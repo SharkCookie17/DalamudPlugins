@@ -17,7 +17,7 @@ Use XIVLauncher with Dalamud enabled. If you used the developer build, remove it
 3. Paste the following URL into the empty field.
 
    ```text
-   https://raw.githubusercontent.com/Ninja1017/Glamour-Lens/main/repo.json
+   https://raw.githubusercontent.com/SharkCookie17/Glamour-Lens/main/repo.json
    ```
 
 4. Click **+**, then **Save and Close**.
