@@ -1,6 +1,24 @@
 # Daily Routines English Toolkit · v3.5
 
-Install **Daily Routines** separately. Add the [shared plugin feed](https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json) to Dalamud, then search for **Daily Routines English Toolkit** in `/xlplugins`. Open `/drenglish` to check status. Use only one installation method.
+Manage English translations for Daily Routines in game. Bundled translations work offline, and you can enable online translation for missing text.
+
+**Install Daily Routines separately first.** Use one installation method. Disable any development copy of the toolkit before installing through Dalamud.
+
+## Install through Dalamud
+
+Launch FFXIV through **XIVLauncher** with Dalamud enabled. Add this repository once for both plugins. If it’s already listed, skip to step 4.
+
+```text
+https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
+```
+
+1. Type `/xlsettings` in chat and open **Experimental**.
+2. Under **Custom Plugin Repositories**, paste the URL into the empty field.
+3. Click **+**, then **Save and Close**.
+4. Type `/xlplugins`, open **All Plugins**, and search for **Daily Routines English Toolkit**. Click **Install**.
+5. Type `/drenglish` to check the toolkit’s status and manage translations.
+
+If you installed through Dalamud, you can skip the Windows installer below.
 
 [Compiled plugin ZIP](./DrEnglishBridge-3.5.0.1.zip?raw=true) · [All plugins](../)
 
@@ -12,7 +30,7 @@ The plugin was compiled against Dalamud 15.0.5.0. Catalog tests passed for 3,030
 
 The desktop toolkit adds English translations to Daily Routines and includes a themed desktop installer. The ZIP contains source and build scripts. The installer builds the plugin locally using your installed Dalamud files.
 
-## Install or update
+### Install or update with the Windows installer
 
 1. Install the [x64 .NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) and extract the full ZIP.
 2. Disable Daily Routines and DrEnglishBridge in every running FFXIV session.
