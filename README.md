@@ -1,12 +1,18 @@
 # Shark Cookie’s Dalamud plugins
 
-Add this URL once under **/xlsettings → Experimental → Custom Plugin Repositories**. Click **+**, save, then open **/xlplugins** to install either or both plugins.
+Launch FFXIV through **XIVLauncher** with Dalamud enabled. Add this repository once for both plugins. If it’s already listed, skip to step 4.
 
 ```text
 https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
 ```
 
-Already using this URL? Refresh the plugin list. Remove any matching development plugin entry and restart FFXIV before switching to the repository version.
+1. Type `/xlsettings` in chat and open **Experimental**.
+2. Under **Custom Plugin Repositories**, paste the URL into the empty field.
+3. Click **+**, then **Save and Close**.
+4. Type `/xlplugins`, open **All Plugins**, and search for **Glamour Lens** or **Daily Routines English Toolkit**. Click **Install** for each plugin you want.
+5. Open `/glamourlens` or `/drenglish` to configure the plugin.
+
+**Switching from a development build?** Remove any matching development plugin entry and restart FFXIV before switching to the repository version.
 
 | Plugin | Version | Command | Download |
 | --- | --- | --- | --- |
@@ -21,7 +27,7 @@ Already using this URL? Refresh the plugin list. Remove any matching development
 
 # Glamour Lens
 
-**Version 1.0.1** · Windows x64 · Dalamud API 15 · By [Shark Cookie](https://github.com/SharkCookie17)
+**Version 1.0.1.1** · Windows x64 · Dalamud API 15 · By [Shark Cookie](https://github.com/SharkCookie17)
 
 Compare vanilla and modded appearances in **FINAL FANTASY XIV**. Click the wizard hat in **Examine** to switch looks for yourself or a nearby synced player. At **Character Selection**, choose a Penumbra collection for each character and preview your favorite outfit before logging in.
 
@@ -29,7 +35,7 @@ Compare vanilla and modded appearances in **FINAL FANTASY XIV**. Click the wizar
 
 ## Installation
 
-Copy this **Dalamud repository URL** using the copy button on the code block.
+Glamour Lens and Daily Routines English Toolkit share this repository. If you already added it, go straight to step 4.
 
 ```text
 https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
