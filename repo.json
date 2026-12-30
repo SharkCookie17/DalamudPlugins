@@ -7,7 +7,7 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Preview synced looks in Examine and choose a collection at character selection.",
-    "Description": "Switch between vanilla and modded appearances with the wizard hat in Examine. Pick a Penumbra collection for each login preview and save your in-game look. Open /glamourlens for settings. Synced previews require PlayerSync.",
+    "Description": "Switch between vanilla and modded appearances with the wizard hat in Examine. Pick a Penumbra collection for each login preview and save your in-game look. Open /glamourlens for settings. Synced previews require PlayerSync.\n\nAdd the shared repository once in /xlsettings → Experimental → Custom Plugin Repositories:\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\nClick +, then Save and Close. In /xlplugins, search for Glamour Lens and click Install.",
     "Tags": [
       "glamour",
       "examine",
@@ -28,7 +28,7 @@
     "Name": "Daily Routines English Toolkit",
     "InternalName": "DrEnglishBridge",
     "AssemblyVersion": "3.5.0.1",
-    "Description": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.",
+    "Description": "Requires Daily Routines. Open /drenglish to manage English translations. Optional online translation sends missing text to MyMemory and can fall back to local LibreTranslate. Changelog support is experimental. Disable any dev copy before installing.\n\nAdd the shared repository once in /xlsettings → Experimental → Custom Plugin Repositories:\nhttps://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json\nClick +, then Save and Close. In /xlplugins, search for Daily Routines English Toolkit and click Install.",
     "Punchline": "English translations and catalog tools, in game",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
