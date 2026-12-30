@@ -1,9 +1,11 @@
 # Shark Cookie’s Dalamud plugins
 
+[**Beta testing**](./beta/) · Get the separate beta feed and testing instructions.
+
 Launch FFXIV through **XIVLauncher** with Dalamud enabled. Add this repository once for both plugins. If it’s already listed, skip to step 4.
 
 ```text
-https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
+https://github.com/SharkCookie17/DalamudPlugins/raw/main/repo.json
 ```
 
 1. Type `/xlsettings` in chat and open **Experimental**.
@@ -38,7 +40,7 @@ Compare vanilla and modded appearances in **FINAL FANTASY XIV**. Click the wizar
 Glamour Lens and Daily Routines English Toolkit share this repository. If you already added it, go straight to step 4.
 
 ```text
-https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
+https://github.com/SharkCookie17/DalamudPlugins/raw/main/repo.json
 ```
 
 > **Already installed?** If your repository entry still uses the previous GitHub username, replace it with the URL above. If you installed the development DLL manually, remove its entry from **Dev Plugin Locations** and restart FFXIV before installing through the repository. Keep only one copy enabled.
@@ -122,7 +124,7 @@ Open **Settings → Character Selection**, enable **Manage character selection**
 Enable **Examine previews** and **Show the wizard hat button** under **Settings → Examine**. You can also use `/glamourlens toggle` while Examine is open.
 
 **Still stuck?**  
-[Report an issue](https://github.com/SharkCookie17/Glamour-Lens/issues) with your plugin version, what you clicked, and the status message from **Details** or `/glamourlens status`. Hide private names and identifiers in screenshots.
+[Report an issue](https://github.com/SharkCookie17/DalamudPlugins/issues) with your plugin version, what you clicked, and the status message from **Details** or `/glamourlens status`. Hide private names and identifiers in screenshots.
 
 ## Version 1.0.1
 
