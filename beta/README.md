@@ -4,6 +4,10 @@
 
 **No beta builds are available right now.** You can add the feed ahead of time. For current releases of Glamour Lens and Daily Routines English Toolkit, use the [stable repository](../README.md).
 
+## Upcoming beta plugins
+
+- [Reportingway](./Reportingway/) — Player reporting assistant with chat evidence and in-game report preparation. Documentation available; installable build pending.
+
 ## Add the beta feed
 
 ```text
