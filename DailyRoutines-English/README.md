@@ -9,7 +9,7 @@ Manage English translations for Daily Routines in game. Bundled translations wor
 Launch FFXIV through **XIVLauncher** with Dalamud enabled. Add this repository once for both plugins. If it’s already listed, skip to step 4.
 
 ```text
-https://github.com/SharkCookie17/Glamour-Lens/raw/main/repo.json
+https://github.com/SharkCookie17/DalamudPlugins/raw/main/repo.json
 ```
 
 1. Type `/xlsettings` in chat and open **Experimental**.

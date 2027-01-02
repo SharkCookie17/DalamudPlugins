@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "Author": "Shark Cookie",
+    "Name": "Reportingway",
+    "InternalName": "Reportingway",
+    "AssemblyVersion": "0.4.0.0",
+    "Punchline": "Draft a player report from a name or chat message, then review it in Support Desk.",
+    "Description": "Right-click a player or chat name to prepare a report. Check their home world, time, location and relevant messages. Choose an offense and transfer the draft to the English Support Desk. Only you can submit. Open Reportingway with /reportingway or /rway.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "Tags": [
+      "chat",
+      "support",
+      "report"
+    ],
+    "RepoUrl": "https://github.com/SharkCookie17/DalamudPlugins/tree/main/beta/Reportingway",
+    "IconUrl": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/preview.png",
+      "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/chat.png"
+    ],
+    "Changelog": "Report Lens is now Reportingway. Use /reportingway or /rway. The new Report, Chat log and Preview tabs keep the form controls visible while you review the incident. Disable any older development copy before installing.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/Reportingway-0.4.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/Reportingway-0.4.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/Reportingway/Reportingway-0.4.0.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]

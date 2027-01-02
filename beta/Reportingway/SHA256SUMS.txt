@@ -1,0 +1,2 @@
+a34737ccba9f1337d57acad47f349290d08438c258189a6d02d2f54bda0ddcac  Reportingway-0.4.0-Source.zip
+b43a9c5332a0a3cbd729c74aa1d1354932c110bad7b85013e4af571e7cd4a305  Reportingway-0.4.0.zip

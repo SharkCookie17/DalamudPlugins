@@ -1,6 +1,6 @@
 # Shark Cookie’s Dalamud plugins
 
-[**Beta testing**](./beta/) · Get the separate beta feed and testing instructions.
+[**Reportingway 0.4.0 beta**](./beta/Reportingway/) · Draft player reports from chat or a player menu. [Add the separate beta feed](./beta/).
 
 Launch FFXIV through **XIVLauncher** with Dalamud enabled. Add this repository once for both plugins. If it’s already listed, skip to step 4.
 

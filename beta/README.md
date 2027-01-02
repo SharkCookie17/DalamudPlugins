@@ -2,29 +2,29 @@
 
 [Stable plugins](../README.md) · [Beta feed](https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/repo.json) · [Report a bug](https://github.com/SharkCookie17/DalamudPlugins/issues/new)
 
-**No beta builds are available right now.** You can add the feed ahead of time. For current releases of Glamour Lens and Daily Routines English Toolkit, use the [stable repository](../README.md).
+## Available betas
 
-## Upcoming beta plugins
+| Plugin | Version | Open with | What it does |
+| --- | --- | --- | --- |
+| [Reportingway](./Reportingway/) | 0.4.0 | `/reportingway` or `/rway` | Prepare a player report, select chat messages and review the draft in Support Desk. |
 
-- [Reportingway](./Reportingway/) — Player reporting assistant with chat evidence and in-game report preparation. Documentation available; installable build pending.
+## Install with Dalamud
 
-## Add the beta feed
+1. Launch FFXIV through XIVLauncher. Type `/xlsettings` and open **Experimental**.
+2. Under **Custom Plugin Repositories**, paste the URL below. Click **+**, then **Save and Close**.
 
 ```text
 https://raw.githubusercontent.com/SharkCookie17/DalamudPlugins/main/beta/repo.json
 ```
 
-1. Launch FFXIV through XIVLauncher with Dalamud enabled.
-2. Type `/xlsettings` and open **Experimental**.
-3. Paste the URL above into **Custom Plugin Repositories**, click **+**, then **Save and Close**.
-4. When a beta is available, open `/xlplugins` and search **All Plugins** for the plugin name. Check the version before installing.
+3. Open `/xlplugins` and search **All Plugins** for **Reportingway**. Install version `0.4.0.0`.
 
-Beta builds can change settings or cause crashes. Back up your settings before testing.
+**Upgrading from Report Lens**  Disable the old plugin and remove its development entry before installing. See the [migration instructions](./Reportingway/#install).
 
-## Report a problem
+Glamour Lens and Daily Routines English Toolkit remain on the [stable feed](../README.md). Reportingway is available through the beta feed only.
 
-[Open an issue](https://github.com/SharkCookie17/DalamudPlugins/issues/new) with the plugin name and beta version in the title. Include what you did, what you expected, and what happened. Remove private details from logs and screenshots.
+## Feedback and removal
 
-## Return to stable
+[Open an issue](https://github.com/SharkCookie17/DalamudPlugins/issues/new) with the plugin version and steps to reproduce the problem. Remove character names, chat and other private information from screenshots and logs.
 
-Disable the beta repository in **Experimental** and save. If you installed a beta, uninstall that build and reinstall the plugin from the [stable repository](../README.md). Disabling the feed alone leaves the installed build in place.
+To stop testing, uninstall Reportingway in `/xlplugins`. You can then disable or remove the beta repository in **Experimental**.
